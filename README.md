@@ -12,6 +12,6 @@ I am a Computer Science undergraduate with a strong foundation in Data Structure
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Prem20-creator&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Prem20-creator&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=Prem20-creator&icon=0&color=blue)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
